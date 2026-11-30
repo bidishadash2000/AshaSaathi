@@ -1,0 +1,20 @@
+{
+  "name": "asha-saathi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voice-first companion for ASHA workers. Hackathon prototype with fictional data.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx serve out",
+    "format": "prettier --write \"app/**/*.{js,jsx}\" \"components/**/*.jsx\" \"lib/**/*.js\""
+  },
+  "dependencies": {
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
